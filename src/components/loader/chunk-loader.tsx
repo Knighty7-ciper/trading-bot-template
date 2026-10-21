@@ -1,7 +1,7 @@
 import brandConfig from '@/../brand.config.json';
 
 export default function ChunkLoader({ message }: { message: string }) {
-    const platformName = brandConfig.platform.name || 'LevisFX';
+    const platformName = brandConfig.platform.name || 'Trading Workspace';
 
     return (
         <main className='app-root branded-loader' aria-live='polite' aria-busy='true'>

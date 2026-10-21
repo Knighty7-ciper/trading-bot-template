@@ -395,7 +395,7 @@ export default class RunPanelStore {
         this.onOkButtonClick = this.onCloseDialog;
         this.onCancelButtonClick = null;
         this.dialog_options = {
-            title: localize("LevisFX isn't quite ready for real accounts"),
+            title: localize("Trading Workspace isn't quite ready for real accounts"),
             message: localize('Please switch to your demo account to run this bot.'),
         };
         this.is_dialog_open = true;
@@ -421,7 +421,7 @@ export default class RunPanelStore {
         this.onCancelButtonClick = null;
         this.dialog_options = {
             title: localize('Import error'),
-            message: localize('This strategy is currently not compatible with LevisFX.'),
+            message: localize('This strategy is currently not compatible with Trading Workspace.'),
         };
         this.is_dialog_open = true;
     };
@@ -472,7 +472,7 @@ export default class RunPanelStore {
                         if (loginid && this.is_running) {
                             botNotification(
                                 localize(
-                                    'You have switched accounts. Our system will finish any LevisFX trades that are running, and LevisFX will not place any new trades.'
+                                    'You have switched accounts. Our system will finish any Trading Workspace trades that are running, and Trading Workspace will not place any new trades.'
                                 )
                             );
                         }

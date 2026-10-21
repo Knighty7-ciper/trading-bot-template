@@ -1,11 +1,11 @@
 {
-    "brand_name": "LevisFX",
-    "brand_domain": "levisfx.site",
+    "brand_name": "Trading Workspace",
+    "brand_domain": "localhost",
     "brand_hostname": {
-        "staging": "staging.levisfx.site",
-        "production": "levisfx.site"
+        "staging": "staging.localhost",
+        "production": "localhost"
     },
-    "domain_name": "LevisFX.site",
+    "domain_name": "localhost",
     "colors": {
         "primary": "#1f7bff",
         "secondary": "#c9d1dc",
@@ -58,14 +58,14 @@
         "css_variable_prefix": "--brand"
     },
     "platform": {
-        "name": "LevisFX",
+        "name": "Trading Workspace",
         "logo": {
             "type": "component",
             "component_name": "BrandLogo",
-            "alt_text": "LevisFX",
+            "alt_text": "Trading Workspace",
             "link_url": "/",
             "show_text": false,
-            "text": "LevisFX"
+            "text": "Trading Workspace"
         },
         "footer": {
             "enable_language_settings": false,
@@ -74,10 +74,10 @@
         "referral_url": "https://t.deriv.link?t=N58LJZH7G88X",
         "hostname": {
             "production": {
-                "com": "levisfx-a3.vercel.app"
+                "com": "localhost"
             },
             "staging": {
-                "com": "staging.levisfx.site"
+                "com": "staging.localhost"
             }
         },
         "auth2_url": {

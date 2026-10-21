@@ -136,7 +136,7 @@ const GuideContent = ({ guide_tab_content, video_tab_content, is_dialog_open }: 
                                     lineHeight='s'
                                     size={isDesktop ? 's' : 'xs'}
                                 >
-                                    <Localize i18n_default_text='Videos on LevisFX' />
+                                    <Localize i18n_default_text='Videos on Trading Workspace' />
                                 </Text>
                             </div>
 

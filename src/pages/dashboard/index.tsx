@@ -50,7 +50,7 @@ const Dashboard = observer(() => {
                 </div>
             </section>
 
-            <section className='levis-dashboard__steps' aria-label='How LevisFX works'>
+            <section className='levis-dashboard__steps' aria-label='How Trading Workspace works'>
                 {['Choose a configured bot', 'Review live analysis', 'Run it from your account'].map((step, index) => (
                     <div className='levis-step' key={step}><strong>0{index + 1}</strong><span>{step}</span></div>
                 ))}

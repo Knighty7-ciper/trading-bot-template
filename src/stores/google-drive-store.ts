@@ -212,7 +212,7 @@ export default class GoogleDriveStore {
 
         const xml_doc = await this.createLoadFilePicker(
             'text/xml,application/xml',
-            localize('Select a LevisFX Strategy')
+            localize('Select a Trading Workspace Strategy')
         );
 
         return xml_doc;

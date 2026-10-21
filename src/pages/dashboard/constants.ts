@@ -8,7 +8,7 @@ export type TSidebarItem = {
 
 export const SIDEBAR_INTRO = (): TSidebarItem[] => [
     {
-        label: localize('Welcome to LevisFX!'),
+        label: localize('Welcome to Trading Workspace!'),
         content: [
             {
                 data: localize(
@@ -21,14 +21,14 @@ export const SIDEBAR_INTRO = (): TSidebarItem[] => [
     },
     {
         label: localize('Guide'),
-        content: [{ data: localize('LevisFX - your automated trading partner') }],
+        content: [{ data: localize('Trading Workspace - your automated trading partner') }],
         link: true,
     },
     {
         label: localize('FAQs'),
         content: [
             {
-                data: localize('What is LevisFX?'),
+                data: localize('What is Trading Workspace?'),
                 faq_id: 'faq-0',
             },
             {

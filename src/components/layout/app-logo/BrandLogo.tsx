@@ -9,7 +9,7 @@ export const BrandLogo = ({ width = 120, height = 32, className = '' }: TBrandLo
     return (
         <img
             src='/assets/brand/levisfx-logo.webp'
-            alt='LevisFX'
+            alt='Trading Workspace'
             width={width}
             height={height}
             className={className}

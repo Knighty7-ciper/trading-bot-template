@@ -31,7 +31,7 @@ const AnalysisPanel = () => {
         <section className='analysis-panel' aria-labelledby='analysis-title'>
             <div className='analysis-panel__header'>
                 <div>
-                    <span className='analysis-panel__eyebrow'>LevisFX intelligence desk</span>
+                    <span className='analysis-panel__eyebrow'>Trading Workspace intelligence desk</span>
                     <h2 id='analysis-title'>Find the next setup</h2>
                     <p>One screen for market context, digit patterns, and ready-to-run bot ideas.</p>
                 </div>
@@ -56,7 +56,7 @@ const AnalysisPanel = () => {
                     <article><span>Trend bias</span><strong className='is-blue'>Range-bound</strong><small>Price is moving inside a defined band</small></article>
                     <article><span>Momentum</span><strong className='is-cyan'>Cooling</strong><small>Wait for confirmation before running</small></article>
                     <article><span>Volatility</span><strong>Elevated</strong><small>Short windows may change quickly</small></article>
-                    <div className='analysis-panel__note'><strong>Risk gate active</strong><span>LevisFX highlights conditions. You decide whether to run a bot and how much to stake.</span></div>
+                    <div className='analysis-panel__note'><strong>Risk gate active</strong><span>Trading Workspace highlights conditions. You decide whether to run a bot and how much to stake.</span></div>
                 </div>
             </div>
 
